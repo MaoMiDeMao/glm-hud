@@ -1,0 +1,8 @@
+{
+  "name": "glm-hud",
+  "version": "1.0.0",
+  "description": "Display GLM model usage (5h/7d token quota, MCP monthly) in Claude HUD status line",
+  "owner": {
+    "name": "suiligang"
+  }
+}
