@@ -17,7 +17,7 @@ description: Use when the user wants to set up, install, or configure GLM usage 
 
 ```bash
 # 克隆到 skills 目录
-git clone https://github.com/suiligang/glm-hud ~/.claude/skills/glm-hud
+git clone https://github.com/MaoMiDeMao/glm-hud ~/.claude/skills/glm-hud
 chmod +x ~/.claude/skills/glm-hud/glm-usage-cache.mjs
 chmod +x ~/.claude/skills/glm-hud/hud-with-glm.sh
 ```
